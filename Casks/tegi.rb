@@ -1,8 +1,8 @@
 # Rendered into Mergemat/homebrew-tap as Casks/tegi.rb by
 # .github/workflows/release.yml.
 cask "tegi" do
-  version "0.6.1"
-  sha256 "203143a42f83d5bd5bef43cdca5f45e6745d2b9b571c8d8a2a1cdd941e2defdd"
+  version "0.6.2"
+  sha256 "541474c6ca1102c5b2a2175a7113524bf66949b847a281d946a641d5208e72e8"
 
   url "https://github.com/Mergemat/tegi/releases/download/v#{version}/tegi-#{version}.zip"
   name "tegi"
