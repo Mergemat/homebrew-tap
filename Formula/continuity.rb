@@ -1,9 +1,9 @@
 class Continuity < Formula
   desc "Set up and run a self-hosted gateway for Celare"
   homepage "https://github.com/Mergemat/continuity"
-  url "https://github.com/Mergemat/continuity/releases/download/v0.2.1/continuity-0.2.1-macos-universal.tar.gz"
-  version "0.2.1"
-  sha256 "eaf4c12ed77d72d4c0d1c4c35f7281cf96d288d805d4042be366706bd7cdd5c0"
+  url "https://github.com/Mergemat/continuity/releases/download/v0.2.2/continuity-0.2.2-macos-universal.tar.gz"
+  version "0.2.2"
+  sha256 "c8a86b07a4143780a7754bc483d1e482b519ff3182985e14b9879de8e916a21d"
   license "GPL-3.0-or-later"
 
   depends_on macos: :sonoma
