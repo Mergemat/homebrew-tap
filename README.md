@@ -12,7 +12,7 @@ If you already have Celare, use `brew upgrade --cask mergemat/tap/celare` when a
 
 ## Continuity
 
-In Celare 0.3.1 or later, open **+ → Set up Continuity**. Enter your Linux VPS IP or SSH alias and use **Pair VPS**. Celare can install the helper with Homebrew. Allow TCP and UDP on the gateway port, which defaults to 8443.
+In Celare 0.4.0 or later, open **+ → Set up Continuity**. Enter your Linux VPS IP or SSH alias and use **Pair VPS**. Celare can install the helper with Homebrew. Your routing rules apply by default. Allow TCP and UDP on the gateway port, which defaults to 8443.
 
 To pair from Terminal instead, replace `YOUR_VPS` with your SSH host. This example allows all public destination ports except DNS on port 53.
 
