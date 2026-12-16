@@ -1,8 +1,8 @@
 # Rendered into Mergemat/homebrew-tap as Casks/celare.rb by
 # .github/workflows/release.yml.
 cask "celare" do
-  version "0.4.3"
-  sha256 "1eb084b0d47edd752f246c9eb6824ec541a0578a73f99a8bd2a65457317231b4"
+  version "0.4.4"
+  sha256 "b1814ccbc32c33910194e99b460e5dfa412d1d3d69016ffc65fea66d7a69f0ab"
 
   url "https://github.com/Mergemat/celare/releases/download/v#{version}/Celare-#{version}.zip"
   name "celare"
